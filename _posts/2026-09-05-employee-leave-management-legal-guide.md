@@ -62,7 +62,7 @@ category: 勞資爭議
 
 依修正後的勞工請假規則第 9 條，勞工有下列情形，**雇主不得視為缺勤而影響其全勤獎金**：
 
-請婚假、喪假、公傷病假及公假。
+請婚假、喪假、{% include post-link.html url="/articles/occupational-injury-compensation-employer-legal-guide/" text="公傷病假" %}及公假。
 
 因妊娠未滿 3 個月流產、未請產假而請普通傷病假。
 
